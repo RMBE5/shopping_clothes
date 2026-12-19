@@ -17,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="zh-TW" className={geistSans.variable}>
+    <html lang="zh-TW" className={geistSans.variable} data-scroll-behavior="smooth">
       <body style={{ background: '#08080c' }}>{children}</body>
     </html>
   );
